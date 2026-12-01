@@ -44,6 +44,5 @@
     "@nuxt/ui": "4.13.0",
     "@nuxtjs/i18n": "^10.6.0",
     "nuxt": "^4.6.4"
-  },
-  "packageManager": "pnpm@9.15.7"
+  }
 }
