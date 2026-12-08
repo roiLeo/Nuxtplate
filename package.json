@@ -29,7 +29,7 @@
     ]
   },
   "devDependencies": {
-    "@nuxt/devtools": "4.2.2",
+    "@nuxt/devtools": "4.3.0",
     "@nuxt/eslint-config": "^1.17.0",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
@@ -42,7 +42,7 @@
   },
   "dependencies": {
     "@nuxt/ui": "4.13.1",
-    "@nuxtjs/i18n": "^10.7.0",
-    "nuxt": "^4.7.0"
+    "@nuxtjs/i18n": "^10.8.0",
+    "nuxt": "^4.7.1"
   }
 }
